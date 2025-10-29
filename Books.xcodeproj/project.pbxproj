@@ -9,6 +9,8 @@
 /* Begin PBXBuildFile section */
 		7CA8E3992DABBC58001F9C1E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 7CA8E3982DABBC58001F9C1E /* Localizable.xcstrings */; };
 		7CA8E3C02DABEEC3001F9C1E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7CA8E3BF2DABEEC3001F9C1E /* LaunchScreen.storyboard */; };
+		7CC2244C2EB2530300EA61DE /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 7CC2244A2EB2530300EA61DE /* README.md */; };
+		7CC2244D2EB2530300EA61DE /* README.ru.md in Resources */ = {isa = PBXBuildFile; fileRef = 7CC2244B2EB2530300EA61DE /* README.ru.md */; };
 		7CC51A9D2DABFD11004EA43D /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 7CC51A9C2DABFD11004EA43D /* InfoPlist.xcstrings */; };
 /* End PBXBuildFile section */
 
@@ -16,6 +18,8 @@
 		7C0A110F2D9C627F0034B1B8 /* Books.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Books.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7CA8E3982DABBC58001F9C1E /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		7CA8E3BF2DABEEC3001F9C1E /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		7CC2244A2EB2530300EA61DE /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7CC2244B2EB2530300EA61DE /* README.ru.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.ru.md; sourceTree = "<group>"; };
 		7CC51A9C2DABFD11004EA43D /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -41,6 +45,8 @@
 		7C0A11062D9C627F0034B1B8 = {
 			isa = PBXGroup;
 			children = (
+				7CC2244A2EB2530300EA61DE /* README.md */,
+				7CC2244B2EB2530300EA61DE /* README.ru.md */,
 				7CA8E3BF2DABEEC3001F9C1E /* LaunchScreen.storyboard */,
 				7CC51A9C2DABFD11004EA43D /* InfoPlist.xcstrings */,
 				7CA8E3982DABBC58001F9C1E /* Localizable.xcstrings */,
@@ -125,6 +131,8 @@
 				7CA8E3C02DABEEC3001F9C1E /* LaunchScreen.storyboard in Resources */,
 				7CC51A9D2DABFD11004EA43D /* InfoPlist.xcstrings in Resources */,
 				7CA8E3992DABBC58001F9C1E /* Localizable.xcstrings in Resources */,
+				7CC2244C2EB2530300EA61DE /* README.md in Resources */,
+				7CC2244D2EB2530300EA61DE /* README.ru.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
